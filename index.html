@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CodeAlpha Music Player</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <section class="player-panel" aria-label="Music player">
+      <div class="top-bar">
+        <div>
+          <p class="eyebrow">CodeAlpha Task 4</p>
+          <h1>Music Player</h1>
+        </div>
+        <button class="icon-btn theme-toggle" type="button" aria-label="Toggle light mode" title="Toggle theme">
+          <span aria-hidden="true">☾</span>
+        </button>
+      </div>
+
+      <div class="now-playing">
+        <div class="cover-wrap">
+          <img class="cover" src="" alt="Album cover">
+        </div>
+
+        <div class="track-meta">
+          <p class="status-text">Now Playing</p>
+          <h2 class="song-title">Song title</h2>
+          <p class="artist-name">Artist name</p>
+          <p class="duration-label">Duration: <span class="song-duration">0:00</span></p>
+        </div>
+      </div>
+
+      <div class="progress-section">
+        <div class="time-row">
+          <span class="current-time">0:00</span>
+          <span class="total-time">0:00</span>
+        </div>
+        <input class="progress-bar" type="range" min="0" max="100" value="0" aria-label="Song progress">
+      </div>
+
+      <div class="controls" aria-label="Playback controls">
+        <button class="icon-btn shuffle-btn" type="button" aria-label="Shuffle" title="Shuffle">
+          <span aria-hidden="true">⤨</span>
+        </button>
+        <button class="icon-btn prev-btn" type="button" aria-label="Previous song" title="Previous">
+          <span aria-hidden="true">⏮</span>
+        </button>
+        <button class="play-toggle" type="button" aria-label="Play" title="Play or pause">
+          <span class="play-icon" aria-hidden="true">▶</span>
+        </button>
+        <button class="icon-btn next-btn" type="button" aria-label="Next song" title="Next">
+          <span aria-hidden="true">⏭</span>
+        </button>
+        <button class="icon-btn repeat-btn" type="button" aria-label="Repeat" title="Repeat">
+          <span aria-hidden="true">↻</span>
+        </button>
+      </div>
+
+      <div class="volume-row">
+        <button class="icon-btn mute-btn" type="button" aria-label="Mute" title="Mute or unmute">
+          <span aria-hidden="true">🔊</span>
+        </button>
+        <input class="volume-slider" type="range" min="0" max="1" value="0.8" step="0.01" aria-label="Volume">
+      </div>
+    </section>
+
+    <aside class="playlist-panel" aria-label="Playlist">
+      <div class="playlist-head">
+        <div>
+          <p class="eyebrow">Playlist</p>
+          <h2>Sample Songs</h2>
+        </div>
+        <span class="track-count">5 tracks</span>
+      </div>
+
+      <label class="search-box">
+        <span aria-hidden="true">⌕</span>
+        <input class="search-input" type="search" placeholder="Search songs or artists" aria-label="Search songs">
+      </label>
+
+      <ul class="playlist"></ul>
+    </aside>
+  </main>
+
+  <audio class="audio"></audio>
+  <script src="script.js"></script>
+</body>
+</html>

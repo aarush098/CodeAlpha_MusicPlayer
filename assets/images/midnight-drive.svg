@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Midnight Drive album art">
+  <rect width="600" height="600" fill="#111827"/>
+  <path d="M300 70l170 460H130z" fill="#1f2937"/>
+  <path d="M300 120l92 360H208z" fill="#22d3ee"/>
+  <path d="M0 390h600" stroke="#f9fafb" stroke-width="18"/>
+  <path d="M250 390l-70 140M350 390l70 140" stroke="#f59e0b" stroke-width="14"/>
+</svg>
